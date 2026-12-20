@@ -1,0 +1,6 @@
+pandas
+pillow
+openpyxl
+matplotlib
+seaborn
+scikit-learn
