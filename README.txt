@@ -76,5 +76,5 @@ japan-photography-to-minecraft/
 
 * **Target Structure:** *Family Mart near Tokyo Skytree* (`Sumida City` — *Nostalgic*)
 * **Planned Scale:** `18 × 12 × 6` blocks (`1m ≈ 1 block` scale)
-* **Primary Palette:** Smooth Quartz / White Concrete, Light Gray Concrete, Lime & Light Blue Concrete signage, and warm Ochre Froglight interior lighting. (Possible change to the block choice to make in unique for the world build.)
+* **Primary Palette:** Smooth Quartz / White Concrete, Light Gray Concrete, Lime & Light Blue Concrete signage, and warm Ochre Froglight interior lighting. (Possible change to the block choice to make it unique for the world build.)
 * *(Final in-game build screenshots coming soon!)*
